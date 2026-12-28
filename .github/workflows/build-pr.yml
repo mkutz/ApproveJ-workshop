@@ -28,7 +28,7 @@ jobs:
           java-version: 21
           distribution: temurin
 
-      - uses: gradle/actions/setup-gradle@c0152e9a6b68fc2b5c1f256331f2e8f82b68ad62
+      - uses: gradle/actions/setup-gradle@c381562cae49c5de3d32504e16118add09c3caa8
 
       - run: ./gradlew check
 
